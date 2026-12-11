@@ -1,0 +1,16 @@
+[
+  {
+    "file": "WinFsp-License.txt",
+    "upstream_url": "https://github.com/winfsp/winfsp/blob/master/License.txt",
+    "git_blob_sha": "372164f96a3c976286f082eb4cece6c2287c60a5",
+    "sha256": "68ae2fa9d8e6110ebdc9a236beecf118e279f8a26530daf09c9e682c231f7879",
+    "bytes": 36658
+  },
+  {
+    "file": "DiscUtils-LICENSE.txt",
+    "upstream_url": "https://github.com/DiscUtils/DiscUtils/blob/develop/LICENSE.txt",
+    "git_blob_sha": "f96005f0392ff2566b420405cbc966e344f77cbd",
+    "sha256": "7f62225e8d08b717f9e580e3768d64791df324dd1ff509a6b5d2a684b9e058c4",
+    "bytes": 1091
+  }
+]

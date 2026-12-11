@@ -1,0 +1,12 @@
+/bin/
+/obj/
+/lib/
+*.exe
+*.dll
+*.pdb
+*.log
+*.zip
+*.local.*
+/verification.json
+/evidence/
+/receipts/

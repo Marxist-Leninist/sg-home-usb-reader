@@ -1,0 +1,14 @@
+{
+  "hostname": "",
+  "user_sid": "",
+  "serial": "",
+  "filesystem_uuid": "",
+  "root_offset": 134217728,
+  "root_length": 3085959168,
+  "qemu_path": "",
+  "qemu_sha256": "",
+  "kernel_path": "",
+  "kernel_sha256": "",
+  "initramfs_path": "",
+  "initramfs_sha256": ""
+}

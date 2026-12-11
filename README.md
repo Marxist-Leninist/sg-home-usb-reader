@@ -4,6 +4,18 @@ A Windows x64 application that presents an explicitly verified USB's ext4 root a
 
 This repository contains the initial GUI application's source as a **configuration template**. No device is enabled by default. The expected serial is empty and the expected GPT disk GUID is `Guid.Empty`; `VerifiedUsb.Open()` throws before any disk enumeration or handle opening until both are configured. No compiled executable, device identity, Windows account SID, host name, private path, or runtime receipt is distributed.
 
+## Optional MCP text editing
+
+The Explorer GUI remains read-only. The separate [MCP reference templates](mcp-reference/README.md)
+provide scoped text editing through a verified, backed-up Linux maintenance worker.
+A configured private deployment completed a controlled edit, exact file restoration
+and repeated-request checks on one Windows computer and USB device; see the
+[sanitized validation summary](mcp-reference/VALIDATION.md).
+
+The public MCP templates are unconfigured and explicitly disabled. Follow their
+private setup and identity-check instructions before use. They do not change the
+GUI build or its read-only behavior, and the validation makes no hardware-boot claim.
+
 ## Configuration and reference layout
 
 Use a private local copy. Independently establish the intended USB serial and GPT disk GUID, then set `ExpectedSerial` and `ExpectedDiskGuid` in `src/VerifiedUsb.cs`. The GUI uses that same serial constant. Do not commit your configured identifiers to this public repository.

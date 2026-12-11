@@ -1,0 +1,33 @@
+# Reference only: replace placeholders in a private copy after review.
+[Unit]
+Description=Scoped USB MCP reference backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=@INSTALL_DIRECTORY@
+EnvironmentFile=@PRIVATE_ENVIRONMENT_FILE@
+LoadCredential=registry_url:@PRIVATE_CREDENTIAL_FILE@
+ExecStart=/usr/bin/python3 @INSTALL_DIRECTORY@/sg_home_usb_backend.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+StateDirectory=sg-home-usb-mcp
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+profile.json
+backend.env
+*.credential
+requests.sqlite3*
+McpJobs/
+McpInvocations/
+evidence/
+backups/
+*.exe
+*.dll
+*.img
+*.cpio*
+vmlinuz*
+build-manifest.json
+receipt.json
